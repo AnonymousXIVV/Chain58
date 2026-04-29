@@ -1,0 +1,44 @@
+
+> chain-iq-frontend@0.1.0 start
+> PORT=5000 HOST=0.0.0.0 DANGEROUSLY_DISABLE_HOST_CHECK=true DISABLE_ESLINT_PLUGIN=true WDS_SOCKET_PORT=443 react-scripts start
+
+node:internal/modules/cjs/loader:1210
+  throw err;
+  ^
+
+Error: Cannot find module './action'
+Require stack:
+- /home/runner/workspace/node_modules/prompts/lib/util/index.js
+- /home/runner/workspace/node_modules/prompts/lib/elements/prompt.js
+- /home/runner/workspace/node_modules/prompts/lib/elements/text.js
+- /home/runner/workspace/node_modules/prompts/lib/elements/index.js
+- /home/runner/workspace/node_modules/prompts/lib/prompts.js
+- /home/runner/workspace/node_modules/prompts/lib/index.js
+- /home/runner/workspace/node_modules/prompts/index.js
+- /home/runner/workspace/node_modules/react-dev-utils/WebpackDevServerUtils.js
+- /home/runner/workspace/node_modules/react-scripts/scripts/start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1207:15)
+    at Module._load (node:internal/modules/cjs/loader:1038:27)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (/home/runner/workspace/node_modules/prompts/lib/util/index.js:4:11)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/runner/workspace/node_modules/prompts/lib/util/index.js',
+    '/home/runner/workspace/node_modules/prompts/lib/elements/prompt.js',
+    '/home/runner/workspace/node_modules/prompts/lib/elements/text.js',
+    '/home/runner/workspace/node_modules/prompts/lib/elements/index.js',
+    '/home/runner/workspace/node_modules/prompts/lib/prompts.js',
+    '/home/runner/workspace/node_modules/prompts/lib/index.js',
+    '/home/runner/workspace/node_modules/prompts/index.js',
+    '/home/runner/workspace/node_modules/react-dev-utils/WebpackDevServerUtils.js',
+    '/home/runner/workspace/node_modules/react-scripts/scripts/start.js'
+  ]
+}
+
+Node.js v20.20.0
